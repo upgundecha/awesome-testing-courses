@@ -109,6 +109,7 @@
 
 ### Software Testing
 
+* [Awesome Test Case Design Playbook, 2025](https://github.com/Treeify-ai/Awesome-Test-Case-Design/tree/main)
 * [Programming Foundations: Software Testing/QA, 2019](https://www.linkedin.com/learning/programming-foundations-software-testing-qa)
 * [Agile Testing, 2018](https://www.linkedin.com/learning/agile-testing-2)
 * [Software Testing: Exploratory Testing, 2019](https://www.linkedin.com/learning/software-testing-exploratory-testing)
