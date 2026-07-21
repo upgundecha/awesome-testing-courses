@@ -504,6 +504,7 @@
 * [Ethical Hacking: Penetration Testing](https://www.pluralsight.com/courses/ethical-hacking-penetration-testing)
 * [Penetration Testing Life Cycle Explained](https://www.pluralsight.com/courses/penetration-testing-lifecycle-explained)
 * [Approaching Automated Security Testing in DevSecOps](https://www.pluralsight.com/courses/approaching-automated-security-testing-devsecops)
+* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI pentest platform and MCP host, covering web, API, Active Directory and Kubernetes, with proof of exploitation.
 * [Introduction to Penetration Testing Using Metasploit](https://www.pluralsight.com/courses/metasploit-penetration-testing-introduction)
 * [Writing Penetration Testing Reports](https://www.pluralsight.com/courses/writing-penetration-testing-reports)
 * [Laying the Foundation for Penetration Testing for CompTIA PenTest+](https://www.pluralsight.com/courses/laying-foundation-penetration-testing)
